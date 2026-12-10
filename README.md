@@ -13,7 +13,7 @@ Coursework in environmental data literacy using R and Quarto. These reports use 
 | [Points, Lines & Polygons](https://palustrine-rose.github.io/ENVS543/PointLinesPolygonHW.html) | Works with vector spatial data in R using points, lines, and polygons. |
 | [Tidyverse](https://palustrine-rose.github.io/ENVS543/TidyverseHW.html) | Tidies and summarizes Virginia *Spiranthes* observations to explore seasonal and geographic patterns in the records. |
 | [Data Visualization with ggplot2](https://palustrine-rose.github.io/ENVS543/GGPlotHW.html) | Uses ggplot2 to communicate patterns through clearly labeled figures. |
-| [Analysis of Variance](https://palustrine-rose.github.io/ENVS543/VarianceHW.html) | Uses ANOVA and Tukey’s test to compare groups defined by rainfall conditions. |
+| [Analysis of Variance](https://palustrine-rose.github.io/ENVS543/VarianceHW.html) | Uses ANOVA and Tukey’s test to compare groups defined by rainfall conditions. | [Dogwood Final Project}(https://palustrine-rose.github.io/ENVS543/DogwoodFinal.html). | A combination of skillsets gained throughout the semester were displayed in this final project which tested Urban Land Use and Reproductive Output in Flowering Dogwood. |
 
 ## Tools and methods
 
